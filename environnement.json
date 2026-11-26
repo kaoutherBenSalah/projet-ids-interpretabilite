@@ -1,0 +1,24 @@
+{
+  "python": "3.13.18",
+  "python_details": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "plateforme": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "environnement_execution": "Google Colab",
+  "calcul": "CPU",
+  "graine_principale": 42,
+  "graines_stabilite": [
+    42,
+    11,
+    123
+  ],
+  "bibliotheques": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.16.3",
+    "xgboost": "3.4.1",
+    "shap": "0.54.1",
+    "matplotlib": "3.10.0",
+    "joblib": "1.6.0"
+  },
+  "remarque": "Versions relevées dans la session de finalisation. Elles décrivent l'environnement actuel."
+}
