@@ -221,3 +221,21 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Données brutes et intermédiaires du projet
+data/
+
+# Archives et captures réseau
+*.zip
+*.pcap
+*.pcapng
+
+# Modèles et sauvegardes numériques volumineuses
+*.joblib
+*.pkl
+*.npz
+
+# Copies de sécurité des notebooks
+results/sauvegardes_notebooks/
+
+# Fichiers temporaires Jupyter
+.ipynb_checkpoints/
